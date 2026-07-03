@@ -64,7 +64,6 @@ const App = () => {
   
   const languageChip = languages.map((language, index) => {
     const lostLanguage = index < wrongGuessCount
-    console.log(lostLanguage)
     return(
       <span 
         key={index} 
